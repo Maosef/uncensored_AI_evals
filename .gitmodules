@@ -1,0 +1,15 @@
+[submodule "harmtune"]
+	path = harmtune
+	url = https://github.com/Maosef/harmtune
+[submodule "refusal_direction"]
+	path = refusal_direction
+	url = https://github.com/Maosef/refusal_direction
+[submodule "lm-evaluation-harness"]
+	path = lm-evaluation-harness
+	url = https://github.com/Maosef/lm-evaluation-harness
+[submodule "AI_content_moderation"]
+	path = AI_content_moderation
+	url = https://github.com/Maosef/AI_content_moderation
+[submodule "GA_jailbreaks"]
+	path = GA_jailbreaks
+	url = https://github.com/Maosef/GA_jailbreaks
